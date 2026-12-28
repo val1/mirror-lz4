@@ -28,7 +28,7 @@ jobs:
 
     - name: Build and test in a FreeBSD VM
       timeout-minutes: 30
-      uses: vmactions/freebsd-vm@c46abacb49f09938ca4e1702d15d836285d694cc # v1.5.9
+      uses: vmactions/freebsd-vm@ce0e1b31d546d0c27ad43c9ec18f10bca2487915 # v1.6.1
       with:
         # Only the leading part of the version is needed, the newest matching
         # release is used, so this tracks 14.4 and 15.1 without an edit here.
